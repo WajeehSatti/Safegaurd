@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "915511998817",
+    "project_id": "safegaurd-cce14",
+    "storage_bucket": "safegaurd-cce14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:915511998817:android:b6bf3617c53db6d3e66d20",
+        "android_client_info": {
+          "package_name": "com.example.safegaurd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAll7xztMB1K2J_nB1qT8oegu2-7yV7Muc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
